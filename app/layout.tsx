@@ -5,6 +5,7 @@ import '@fontsource-variable/vazirmatn';
 import './globals.css';
 import { preferences } from '../lib/preferences';
 import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 export const metadata: Metadata = {
   title: 'Ahad Mohammadi — Full-stack JavaScript Developer',
@@ -34,6 +35,7 @@ export default async function RootLayout({
         />
         {children}
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
