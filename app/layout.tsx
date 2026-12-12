@@ -8,9 +8,25 @@ import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
 export const metadata: Metadata = {
-  title: 'Ahad Mohammadi — Full-stack JavaScript Developer',
+  metadataBase: new URL("https://ahadmohammadi.ir"),
+
+  title: "Ahad Mohammadi | Full Stack JavaScript Developer",
+
   description:
-    'Get to know Ahad Mohammadi, explore his work, or request a callback.',
+    "Ahad Mohammadi is a Full Stack JavaScript Developer specializing in React, Next.js, TypeScript, Node.js and scalable web applications.",
+
+  alternates: {
+    canonical: "/",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
 };
 
 export default async function RootLayout({
